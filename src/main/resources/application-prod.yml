@@ -1,0 +1,4 @@
+app:
+  env: prod
+
+# Phase 1: datasource via env vars / jndi

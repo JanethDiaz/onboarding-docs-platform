@@ -1,0 +1,4 @@
+app:
+  env: local
+
+# Phase 1: datasource + liquibase

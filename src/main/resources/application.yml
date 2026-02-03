@@ -1,0 +1,15 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /onboarding-docs
+
+spring:
+  application:
+    name: onboarding-docs-platform
+  profiles:
+    active: local
+
+logging:
+  level:
+    root: INFO
+    com.acme.onboarding_docs_platform: INFO
